@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#dcebc8"/>
+  <circle cx="182" cy="52" r="24" fill="#f2c14e"/>
+  <path d="M0 196 Q70 168 130 188 T240 184 L240 240 L0 240 Z" fill="#4a7c43"/>
+  <path d="M18 150 Q90 128 150 142" fill="none" stroke="#5b4230" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="86" cy="122" rx="26" ry="17" fill="#2e6f8e"/>
+  <circle cx="110" cy="108" r="12" fill="#2e6f8e"/>
+  <polygon points="121,106 138,111 121,116" fill="#e08a2e"/>
+  <circle cx="113" cy="105" r="2.6" fill="#10222c"/>
+  <path d="M64 128 L38 142 L60 142 Z" fill="#1f4e64"/>
+  <ellipse cx="84" cy="124" rx="15" ry="9" fill="#f2c14e"/>
+  <g fill="none" stroke="#b03a3a" stroke-width="4" stroke-linecap="round">
+    <path d="M148 92 A34 34 0 0 1 148 130"/>
+    <path d="M164 80 A52 52 0 0 1 164 142"/>
+    <path d="M180 68 A70 70 0 0 1 180 154"/>
+  </g>
+  <text x="120" y="226" font-family="Georgia,serif" font-size="16" fill="#23401f" text-anchor="middle">Linguagem Animal</text>
+</svg>
