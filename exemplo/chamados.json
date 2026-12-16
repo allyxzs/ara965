@@ -1,0 +1,10 @@
+{"chamados": [
+  {"id": "C1", "especie": "sabiá-de-mentira", "freq_min_hz": 3400, "freq_max_hz": 5100, "duracao_ms": 170, "repeticoes": 7, "contexto": "predador avistado", "varredura": "desce"},
+  {"id": "C2", "especie": "sabiá-de-mentira", "freq_min_hz": 3300, "freq_max_hz": 5000, "duracao_ms": 200, "repeticoes": 6, "contexto": "predador avistado", "varredura": "desce"},
+  {"id": "C3", "especie": "tico-tico-fictício", "freq_min_hz": 2250, "freq_max_hz": 2950, "duracao_ms": 300, "repeticoes": 2, "contexto": "bando em movimento"},
+  {"id": "C4", "especie": "tico-tico-fictício", "freq_min_hz": 2300, "freq_max_hz": 2900, "duracao_ms": 350, "repeticoes": 2, "contexto": "bando em movimento"},
+  {"id": "C5", "especie": "beija-flor-inventado", "freq_min_hz": 2700, "freq_max_hz": 4100, "duracao_ms": 760, "repeticoes": 4, "contexto": "amanhecer na clareira"},
+  {"id": "C6", "especie": "beija-flor-inventado", "freq_min_hz": 2800, "freq_max_hz": 4000, "duracao_ms": 690, "repeticoes": 5, "contexto": "amanhecer na clareira"},
+  {"id": "C7", "especie": "coruja-de-papel", "freq_min_hz": 1450, "freq_max_hz": 2050, "duracao_ms": 540, "repeticoes": 3, "contexto": "poleiro da borda", "varredura": "desce"},
+  {"id": "C8", "especie": "coruja-de-papel", "freq_min_hz": 1500, "freq_max_hz": 2100, "duracao_ms": 500, "repeticoes": 3, "contexto": "poleiro da borda", "varredura": "desce"}
+]}
